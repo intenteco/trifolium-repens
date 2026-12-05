@@ -1,0 +1,18 @@
+{
+  "document_kind": "claim_ledger",
+  "schema_version": "ecopunk-model-claims-v2",
+  "catalogue": {
+    "id": "ecopunk-model-deliverables",
+    "version": "2026-10-24.2",
+    "sha256": "c0cb76151bf5d0776afaae4d59d7427efb65633bf359d3f4c2bda83c361c91cb"
+  },
+  "subject": {
+    "entity_id": "urn:qualia:taxon:trifolium_repens",
+    "dossier_id": "WEB-WP-16G-trifolium-repens",
+    "families": [
+      "flora_funga"
+    ],
+    "reported_status": "incomplete"
+  },
+  "notes": "Rows not yet enumerated. Morphology values in species-registry.json are estimates pending flora-treatment verification; no human review recorded."
+}

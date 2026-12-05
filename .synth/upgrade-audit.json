@@ -1,0 +1,500 @@
+{
+  "slug": "trifolium-repens",
+  "root_kind": "eco-intent",
+  "local_path": "C:\\github\\eco-intent\\trifolium-repens",
+  "target_github_repo": "https://github.com/intenteco/trifolium-repens",
+  "family_id": "flora_groundcover_herb",
+  "batch_wave": "Wave 1 — IntentEco Groundcover & Catalog Taxa Completion",
+  "involves_human_beings": false,
+  "domain_boundary_flag": false,
+  "git": {
+    "initialized": true,
+    "commits": 0,
+    "remote_url": "https://github.com/intenteco/trifolium-repens.git",
+    "on_github_public": false,
+    "dirty_count": 10,
+    "dirty_sample": [
+      "?? .gitignore",
+      "?? .synth/",
+      "?? README.md",
+      "?? dist/",
+      "?? dossier/",
+      "?? manifest.q42.yaml",
+      "?? ontology/",
+      "?? previews/"
+    ]
+  },
+  "webizen_website_consumers": [
+    "data/ewm/places/se-australia-catchment.json",
+    "data/ewm/places/se-australia-catchment.ttl",
+    "data/ewm/species-catalog.ttl"
+  ],
+  "deliverables": {
+    "manifest_q42_yaml": true,
+    "n3_count": 2,
+    "shacl_count": 1,
+    "shex_count": 0,
+    "hmc_count": 1,
+    "hmc_details": [
+      {
+        "file": "trifolium-repens.hmc",
+        "bytes": 5508691,
+        "mib": 5.25,
+        "exceeds_cf_25mib": false,
+        "valid_qbdl": true,
+        "entry_count": 19,
+        "version": 1,
+        "flags": 1,
+        "index_bytes": 7763,
+        "crc32c_hex": "0xad725259"
+      }
+    ],
+    "d10_top_count": 3,
+    "d10_details": [
+      {
+        "file": "trifolium-repens-pbr.10d",
+        "bytes": 521344,
+        "valid_magic": true,
+        "header_version": 2,
+        "section_types": [
+          "QuantizedMesh",
+          "ProvenanceSidecar",
+          "FieldSidecar",
+          "Topology",
+          "SpatialIndex",
+          "SurfaceReading(VertexRGBA)",
+          "Materials(MAT4)",
+          "TextureCoordinates(UV01)",
+          "ManifoldIdentityV2(MID2)",
+          "SkeletalAnimation(SKL)",
+          "EntityOntology(EONT)",
+          "ProceduralSynthesis(PROC)"
+        ],
+        "mid2_fields": [
+          "FRM1_NRM1(0x0200)",
+          "CBLD_RDF(0x0305)",
+          "MSTR_L0_L6(0x0304)",
+          "HOLO_PHASE(0x0306)",
+          "CBLD_RDF(0x0305)",
+          "CBLD_RDF(0x0305)",
+          "CBLD_RDF(0x0305)"
+        ],
+        "has_holo_0x0306": true,
+        "has_mstr_0x0304": true,
+        "has_cbld_0x0305": true,
+        "has_gtop_0x0300": false,
+        "has_aref_0x0301": false,
+        "has_inst_0x0303": false,
+        "has_uv01": true,
+        "has_materials": true,
+        "has_vertex_rgba": true,
+        "has_skl": true,
+        "skl_magic": "SKL2",
+        "has_eont_17": true,
+        "eont_affordance_count": 3,
+        "has_proc_18": true,
+        "vertices": 2082,
+        "triangles": 3200,
+        "bbox_min": [
+          -0.2589,
+          -0.0538,
+          -0.297
+        ],
+        "bbox_max": [
+          0.2782,
+          0.1739,
+          0.2935
+        ],
+        "bbox_extents_m": [
+          0.5372,
+          0.2277,
+          0.5905
+        ],
+        "bbox_diagonal_m": 0.8301,
+        "flags": 1,
+        "materials_element_count": 0,
+        "mid2_coordinates_10d": [
+          0.0,
+          3.0,
+          2.0,
+          0.0096,
+          0.0601,
+          -0.0018,
+          0.0,
+          1.0,
+          1.0,
+          0.5
+        ]
+      },
+      {
+        "file": "trifolium-repens-skinned.10d",
+        "bytes": 568320,
+        "valid_magic": true,
+        "header_version": 2,
+        "section_types": [
+          "QuantizedMesh",
+          "ProvenanceSidecar",
+          "FieldSidecar",
+          "Topology",
+          "SpatialIndex",
+          "SurfaceReading(VertexRGBA)",
+          "Materials(MAT4)",
+          "TextureCoordinates(UV01)",
+          "ManifoldIdentityV2(MID2)",
+          "SkeletalAnimation(SKL)",
+          "ProceduralSynthesis(PROC)"
+        ],
+        "mid2_fields": [
+          "FRM1_NRM1(0x0200)",
+          "CBLD_RDF(0x0305)",
+          "MSTR_L0_L6(0x0304)",
+          "HOLO_PHASE(0x0306)",
+          "CBLD_RDF(0x0305)",
+          "CBLD_RDF(0x0305)",
+          "CBLD_RDF(0x0305)",
+          "MRP1_MORPH(0x0201)"
+        ],
+        "has_holo_0x0306": true,
+        "has_mstr_0x0304": true,
+        "has_cbld_0x0305": true,
+        "has_gtop_0x0300": false,
+        "has_aref_0x0301": false,
+        "has_inst_0x0303": false,
+        "has_uv01": true,
+        "has_materials": true,
+        "has_vertex_rgba": true,
+        "has_skl": true,
+        "skl_magic": "SKL1",
+        "has_eont_17": false,
+        "eont_affordance_count": 0,
+        "has_proc_18": true,
+        "vertices": 2082,
+        "triangles": 3200,
+        "bbox_min": [
+          -0.2589,
+          -0.0538,
+          -0.297
+        ],
+        "bbox_max": [
+          0.2782,
+          0.1739,
+          0.2935
+        ],
+        "bbox_extents_m": [
+          0.5372,
+          0.2277,
+          0.5905
+        ],
+        "bbox_diagonal_m": 0.8301,
+        "flags": 1,
+        "materials_element_count": 0,
+        "mid2_coordinates_10d": [
+          0.0,
+          3.0,
+          2.0,
+          0.0096,
+          0.0601,
+          -0.0018,
+          0.0,
+          1.0,
+          1.0,
+          0.5
+        ]
+      },
+      {
+        "file": "trifolium-repens.10d",
+        "bytes": 521344,
+        "valid_magic": true,
+        "header_version": 2,
+        "section_types": [
+          "QuantizedMesh",
+          "ProvenanceSidecar",
+          "FieldSidecar",
+          "Topology",
+          "SpatialIndex",
+          "SurfaceReading(VertexRGBA)",
+          "Materials(MAT4)",
+          "TextureCoordinates(UV01)",
+          "ManifoldIdentityV2(MID2)",
+          "SkeletalAnimation(SKL)",
+          "EntityOntology(EONT)",
+          "ProceduralSynthesis(PROC)"
+        ],
+        "mid2_fields": [
+          "FRM1_NRM1(0x0200)",
+          "CBLD_RDF(0x0305)",
+          "MSTR_L0_L6(0x0304)",
+          "HOLO_PHASE(0x0306)",
+          "CBLD_RDF(0x0305)",
+          "CBLD_RDF(0x0305)",
+          "CBLD_RDF(0x0305)"
+        ],
+        "has_holo_0x0306": true,
+        "has_mstr_0x0304": true,
+        "has_cbld_0x0305": true,
+        "has_gtop_0x0300": false,
+        "has_aref_0x0301": false,
+        "has_inst_0x0303": false,
+        "has_uv01": true,
+        "has_materials": true,
+        "has_vertex_rgba": true,
+        "has_skl": true,
+        "skl_magic": "SKL2",
+        "has_eont_17": true,
+        "eont_affordance_count": 3,
+        "has_proc_18": true,
+        "vertices": 2082,
+        "triangles": 3200,
+        "bbox_min": [
+          -0.2589,
+          -0.0538,
+          -0.297
+        ],
+        "bbox_max": [
+          0.2782,
+          0.1739,
+          0.2935
+        ],
+        "bbox_extents_m": [
+          0.5372,
+          0.2277,
+          0.5905
+        ],
+        "bbox_diagonal_m": 0.8301,
+        "flags": 1,
+        "materials_element_count": 0,
+        "mid2_coordinates_10d": [
+          0.0,
+          3.0,
+          2.0,
+          0.0096,
+          0.0601,
+          -0.0018,
+          0.0,
+          1.0,
+          1.0,
+          0.5
+        ]
+      }
+    ],
+    "lod_count": 3,
+    "q42_files": [
+      "index.q42",
+      "taxon.q42",
+      "trifolium-repens-gtop.q42"
+    ],
+    "m64_count": 1,
+    "emf_count": 1,
+    "qac_count": 0,
+    "actuation_vibe": true,
+    "claims_dossier": true,
+    "synth_verify_outputs_status": "fail"
+  },
+  "vibe_metrics": {
+    "primary_vibe": "trifolium-repens.vibe",
+    "bytes": 341382,
+    "invoke_count": 264,
+    "distinct_morphisms": [
+      "hypermedia.electromagnetics.compile_emf",
+      "hypermedia.electromagnetics.render_spectral_slice",
+      "hypermedia.electromagnetics.synthesize_prospect_leaf_emf",
+      "hypermedia.geodesy.compile_m64",
+      "hypermedia.kinetics.bind_skin_and_morphs",
+      "hypermedia.kinetics.compile_skl2_rig",
+      "hypermedia.kinetics.step_cartoon_kinetics",
+      "hypermedia.manifold.compile_10d_pbr",
+      "hypermedia.manifold.evaluate_field",
+      "hypermedia.manifold.instance_on_points",
+      "hypermedia.manifold.loft",
+      "hypermedia.manifold.realize_instances",
+      "hypermedia.manifold.revolve",
+      "hypermedia.manifold.simplify",
+      "hypermedia.manifold.sweep_assembly_profile",
+      "hypermedia.radiance.encode_rgba_png",
+      "hypermedia.surface.compile_bsdf_graph",
+      "hypermedia.surface.compute_mikktspace",
+      "hypermedia.surface.pack_pbr_set",
+      "hypermedia.surface.synthesize_maps",
+      "hypermedia.surface.unwrap_slim",
+      "qualia.manifold.compile_ssm1_and_eont_affordances",
+      "qualia.topology.harbour_gtop_geometry_graphs"
+    ]
+  },
+  "ontology_status": {
+    "has_strata_l0_l6": true,
+    "has_l6_quantum_physics": true,
+    "has_coordinates_10d": false,
+    "has_3_delivery_profiles": true,
+    "has_bom_components": false,
+    "has_ports": false,
+    "uses_owl": false,
+    "has_qudt": true,
+    "has_selfhood_agency": false,
+    "has_solid_exit_metadata": false,
+    "colab_high_ram_burst_candidate": true,
+    "recommended_lod_cloud_ontologies": [
+      {
+        "id": "agrovoc",
+        "name": "AGROVOC",
+        "tier": "T2_ArchiveOrOboStep",
+        "uses_owl": false,
+        "owl_policy": "partition_human_and_natural_no_owl_thing",
+        "triples": 5878468,
+        "human": false,
+        "colab_burst": true
+      },
+      {
+        "id": "bioportal-ncbitaxon",
+        "name": "NCBI organismal classification",
+        "tier": "T1_DirectQ42Ready",
+        "uses_owl": true,
+        "owl_policy": "migrate_owl_to_shacl_strip_thing",
+        "triples": 4154130,
+        "human": false,
+        "colab_burst": true
+      },
+      {
+        "id": "bioportal-po",
+        "name": "Plant Anatomy",
+        "tier": "T1_DirectQ42Ready",
+        "uses_owl": true,
+        "owl_policy": "migrate_owl_to_shacl_strip_thing",
+        "triples": 21840,
+        "human": true,
+        "colab_burst": false
+      },
+      {
+        "id": "bioportal-envo",
+        "name": "Environment Ontology",
+        "tier": "T1_DirectQ42Ready",
+        "uses_owl": true,
+        "owl_policy": "partition_human_and_natural_to_shacl_retain_made_owl",
+        "triples": 26584,
+        "human": false,
+        "colab_burst": false
+      },
+      {
+        "id": "geonames-semantic-web",
+        "name": "GeoNames Semantic Web",
+        "tier": "T1_DirectQ42Ready",
+        "uses_owl": false,
+        "owl_policy": "partition_human_and_natural_no_owl_thing",
+        "triples": 93896732,
+        "human": false,
+        "colab_burst": true
+      }
+    ]
+  },
+  "semantic_spatial_and_boundary_schema": {
+    "has_gtop_in_10d": false,
+    "is_terrain_or_hydrology_substrate": false,
+    "role_summary": "Botanical Spatial & Ecological Boundary Descriptor — binds subterranean root-zone competition, trunk collision, canopy microclimate shade volume, and fauna/harvester interaction anchors.",
+    "boundary_and_spatial_contracts": [
+      "**Subterranean Root-Plate & Mycorrhizal Envelope (`RCC8` + `.m64` Coupling):** radial root-crown footprint, required rootable soil depth window `[h_bedrock(x,z) + eps, h_terrain(x,z) - d_min(s)]`, and Common Mycorrhizal Network (`CMN`) rhizosphere exchange radius.",
+      "**Basal Collar & Stem Collision Boundary:** exact `(0, h_terrain(x0,z0), 0)` ground-contact ring, trunk DBH obstacle cylinder for `navigate_funnel_orca` / XPBD collision, and maximum slope-stability overturning moment (`MN*m`).",
+      "**Canopy Drip-Line & Microclimate Volume (`GTOP` 3-cell + `.emf`):** 3D crown envelope projecting photosynthetically active radiation (`PAR`) shade, windbreak shelter factor, and leaf-litter deposition zone onto underlying terrain cells.",
+      "**Fauna & Harvester Semantic Socket Graph (`GTOP` `0x0300` 0/1-cells):** tagged `perchable_bough` segments (with diameter & load limit for birds/arboreal marsupials), `nectar_flower_cluster` / `harvestable_fruit` nodes, and `hollow_refuge` cavities."
+    ],
+    "required_spatial_semantic_upgrade": "**[Structured Semantic Spatial & Boundary Description (`GTOP` `0x0300` + `RCC8` `.q42`)]** Seal anchored `GTOP` geometry-topology graph (`qualia.topology.harbour_gtop_geometry_graphs`, currently `GTOP=False`) + `RCC8`/situated spatial predicates (`qualia.q42.encode_spatial_predicates_and_situated_place_time`) encoding footprints, horizon/enclosure boundaries, clearance zones, NavMesh portals, and 3D socket anchors for deterministic VibeScript/SHACL scripting."
+  },
+  "responsive_ecology_botany_variants_and_foliage": {
+    "q42_interaction_vault": "dist/taxon.q42",
+    "has_responsive_n3_rules": true,
+    "responsive_environment_rules": [
+      "**Walk-Through Elastic Parting & Trampling Rule (`N3Logic` in `taxon.q42`):** When any actor (`NaturalPerson`, `Macropus`, `Vombatus`, `Rover4WD`) overlaps the tussock/rosette `GTOP` envelope (`RCC8:PO`), compute tangential contact impulse from actor velocity & mass -> bend `SKL2`/`HOLO` culms radially away from foot/wheel contact with viscoelastic recovery (`tau_recover = 1.8..4.5 s`), or blend `MRP1` `trampled_mat` morph if cumulative shear exceeds turf yield.",
+      "**Herbivore Grazing, Defoliation Morph & Regrowth Rule (`TrophicGrazingRule` in `taxon.q42`):** When a compatible grazer (`macropus-giganteus`, `wallabia-bicolor`, `vombatus-ursinus`) invokes `action.forage_graze` (`canGrazeTaxon` match + `edible_biomass_g > stubble_floor_g`), synchronize paired `forage_graze_bite` + `grass_bite_tug` clips, blend `MRP1` `intact_culm -> grazed_stubble_bite`, transfer QUDT `kJ` + moisture to grazer `InstanceState64`, and schedule thermal-time (`GDD` + `.m64` soil moisture + `.emf` PAR) culm regrowth.",
+      "**Wind Wave, Frost/Drought Curing & Seed Dispersal (`N3Logic` + `.emf`/`.m64`):** Propagate travelling gust waves across grassland cohorts, shift chlorophyll -> dry straw (`c_dry`) under `.m64` soil moisture deficit, and trigger epizoochorous/anemochorous seed release (`Austrostipa` awns / `Taraxacum` pappus)."
+    ],
+    "bookmarks_pinned_count": 7,
+    "has_cached_ala_gbif_json": true,
+    "has_taxonomic_backbone_iris": true,
+    "has_austraits_ala_in_ontology": false,
+    "online_dataset_sources": [
+      "**APNI / APC (`id.biodiversity.org.au`):** Canonical Australian Plant Census taxon concept IRI, authorship, basionym/synonymy, and native/naturalised status.",
+      "**AusTraits (`austraits.org`, CC-BY 4.0):** Measured quantitative morphological & physiological traits (`leaf_length_mm`, `leaf_width_mm`, `specific_leaf_area_m2_kg`, `plant_height_m`, `wood_density_g_cm3`, `rooting_depth_m`, `seed_mass_mg`, `photosynthetic_pathway`, `fire_resprouting_capacity`, `flowering_months`) replacing hand-estimated generator numbers.",
+      "**Atlas of Living Australia (`api.ala.org.au`) & GBIF (`api.gbif.org`):** Biocache occurrence density, IBRA bioregion & elevation envelope, and state distribution facets.",
+      "**World Flora Online (`WFO`) + VicFlora / PlantNET / EUCLID + TERN (`w3id.org/tern`) + BioPortal (`PO`, `FLOPO`, `ENVO`):** Organ-level anatomical terms, phenology stages, and soil/habitat niche predicates."
+    ],
+    "has_twin_family_variants": true,
+    "has_proc_section_18": true,
+    "uses_single_fixed_seed_bake": false,
+    "variant_and_cohort_specification": "Pack `TwinFamilyManifest` (`variant_matrix.rs`) inside `dist/trifolium-repens.hmc` across (`BiologicalPhenotype::Hermaphroditic` / `Monomorphic` (plus separate staminate/pistillate floral morph states)) × `LifecycleStage::{SeedOrSpore, Juvenile (seedling/sapling — e.g. glaucous opposite sessile juvenile foliage in Eucalyptus), Adult (reproductive mature crown), Senescent ('old' veteran hollow-bearing / staghorn crown), Deceased (standing stag / dry litter)}` + **Multi-Seed Procedural Cohort (`procedural_seed: u64` + `PROC` `SectionType=18` + `SSM1`)** so placed plants never repeat as identical clones (replacing single slug-seeded static bake).",
+    "foliage_and_terminal_branching_diagnosis": {
+      "applicable": true,
+      "uses_instance_on_points_without_rotations": true,
+      "flattens_via_realize_instances": true,
+      "uses_rust_fspm_and_junction_weld": false,
+      "uses_two_tier_aref_leaf_sprays": false,
+      "uses_prospect_spectral_leaf": true,
+      "identified_code_to_model_translation_gaps": [
+        "`instance_on_points` is invoked with `points` + `scales` ONLY (no `rotations` / branch-tangent frames), causing single leaves to hang parallel in mid-air like unoriented confetti instead of radiating along shoots.",
+        "`realize_instances` flattens all leaves into static monolithic `foliage_layer_*` meshes (bloating `.hmc` to 30–47 MiB) instead of Two-Tier `AREF` (`0x0301`) + `INST` (`0x0303`) instanced branched leaf-sprays.",
+        "Bypasses the Rust botanical engines (`biosphere-authoring-forge::botanical_junction::weld_multi_junction` Da Vinci pipe-model $r^n = \\sum r_i^n$ + `qualia.botany.step_fspm_vascular_and_leaf` phyllotaxis, petiole twist & Murray's-law venation + `foliage_aggregate::cluster_foliage_aggregate_lods`), stopping woody geometry at coarse capped tubes (`caps: true`) without terminal branchlet -> twiglet -> petiole -> lamina sub-branching."
+      ],
+      "remediation_pipeline": "1) Generate continuous bifurcating woody hierarchy (`trunk -> primary_bough -> secondary_limb -> tertiary_branchlet -> terminal_shoot_twiglet`) welded with `botanical_junction::weld_multi_junction` (pipe-model radii, zero floating/capped cylinder gaps); 2) Author 4–8 reusable **Terminal Branchlet Spray Archetypes** (each an articulated fine twiglet + phyllotactic petioles + curved/falcate/compound veined leaf blades + buds/capsules driven by `qualia.botany.step_fspm_vascular_and_leaf` and AusTraits `leaf_length`/`leaf_width`/`droop`); 3) Instance sprays at terminal shoot tips with full **PGA Motor tangent/azimuth/gravitropic rotations** via `qualia.manifold.compose_assembly_10d` (`AREF` `0x0301` + `INST` `0x0303` + `SSM1`); 4) Build 6-tier silhouette-preserving stochastic foliar cards via `cluster_foliage_aggregate_lods` + `synthesize_prospect_leaf_emf` two-sided backlit translucency."
+    },
+    "required_ecology_botany_foliage_upgrades": [
+      "**[Online Botany & Biodiversity Dataset Ingestion (`taxon.q42`)]** Harvest & compile authoritative quantitative traits, phenology, and taxonomy from online datasets (`AusTraits` CC-BY 4.0 measured leaf/height/root/wood/fire traits, `APNI/APC`, `ALA Biocache`, `GBIF`, `WFO`, `Plant Ontology` `PO`/`FLOPO`) into `ontology/taxon.n3` + `traits-provenance.n3` -> `dist/taxon.q42` (backbone IRIs present: `True`, bookmarks pinned: `7`, cached ALA/GBIF JSON: `True`).",
+      "**[Terminal Branchlet Sub-Branching & Foliage Architecture Overhaul]** Replace unrotated/flattened `instance_on_points` + `realize_instances` leaf clouds with welded pipe-model terminal twiglets (`weld_multi_junction`), phyllotactic petiole-and-lamina spray archetypes (`qualia.botany.step_fspm_vascular_and_leaf`), PGA-oriented Two-Tier `AREF`+`INST` instancing (`compose_assembly_10d`), 6-tier `cluster_foliage_aggregate_lods`, and `PROSPECT` two-sided leaf translucency."
+    ]
+  },
+  "kinetics_triggers_macros_and_llm_prep": {
+    "current_skl_in_10d": true,
+    "current_eont_in_10d": true,
+    "current_mrp1_in_10d": true,
+    "actuation_vibe_status": "substantive_curves",
+    "actuation_vibe_bytes": 2756,
+    "has_canonical_event_hooks": false,
+    "rigging_specification": "Dual Above- & Below-Ground Botanical `SKL2` Rig: (A) **Subterranean Fibrous/Rhizomatous Root-Crown Skeleton (`SKL2` + Micro-Slope Boundary Clamp):** articulated `rhizome_crown` -> radial `fibrous_root_fan_0..5` chains (`compile_skl2_rig` + `solve_two_bone_ik`) constrained to `y_joint + r <= h_terrain(x, z) - 0.02 m` and `>= h_bedrock(x, z)` so sloped embankments and X-ray `rhizosphere` views never expose floating roots. (B) **Above-Ground Canopy Rig:** `root_collar_anchor` (`(0, h_terrain(x0,z0), 0)`, XPBD overturning moment coupling) -> `trunk_primary` (`k=1`) -> `scaffold_boughs` (`k=2`) -> `twigs_lamina_flutter` (`k>=3`, `HOLO` `0x0306` harmonic modes $\\omega_k, \\zeta_k$), plus `MRP1` phenology morphs (`bud_to_anthesis`, `drought_wilting_curl`, `epicormic_resprout`).",
+    "required_animation_clips": [
+      "root_plate_slope_and_strata_conform_ik (`on_spawn` -> `IOVR`)",
+      "wind_calm_breeze_sway",
+      "wind_gust_storm_deflection_and_root_tension_xpbd",
+      "seasonal_anthesis_flowering_morph",
+      "drought_hydraulic_closure_curl",
+      "fauna_perch_or_harvest_branch_impulse"
+    ],
+    "required_triggers": [
+      "trigger.terrain_slope_or_erosion_update (`h_terrain(x,z)` / `.m64` horizon change -> re-solve subterranean `SKL2` root-chain IK within `[h_bedrock + eps, h_terrain - d_min]`)",
+      "trigger.wind_gust_impulse (local wind vector > threshold -> excite `HOLO`/XPBD bough sway & transfer overturning moment into `SKL2` sinker/lateral root tension)",
+      "trigger.soil_moisture_xylem_stress (`xylem_mpa < -2.2` from `.m64` soil -> drive stomatal closure, `drought_curl` morph & deep phreatophytic taproot hydraulic lift)",
+      "trigger.pollinator_or_harvester_contact (fauna/human interaction -> branch impulse + fruit/seed `EONT` yield affordance)",
+      "trigger.fire_thermal_pulse (`.emf` radiant flux -> char state + subterranean lignotuber/rhizome survival + post-fire epicormic resprout)"
+    ],
+    "required_macros": [
+      "macro.conform_roots_to_sloped_terrain: sample `h_terrain(x,z)` & `.m64` SLGA bedrock/water-table around `(x0,z0)` -> solve `SKL2` lateral/sinker/taproot DCA IK -> validate SHACL `y_joint + r <= h_terrain - d_min` -> seal `IOVR` instance motors",
+      "macro.seasonal_phenology_step: advance ontogeny/age -> scale allometric root/crown `DevelopmentalKeyframeRecord` -> blend `MRP1` floral/fruit morphs -> update `.emf` canopy shade",
+      "macro.cooperative_selective_harvest (where applicable): check SHACL stewardship quota -> play harvest impulse -> decrement harvestable fruit count"
+    ],
+    "tiny_llm_preparation": {
+      "in_scope_now": "Preparation & deterministic interface sealing ONLY (tiny `.p64` model weights remain separate).",
+      "eont_section_17_required": true,
+      "ethogram_ai_tool_projection": "Invoke `qualia.twin.evaluate_ethogram_and_entity_affordance` with `export_ai_tools: true` so every `AffordanceBinaryRecord` (`action_id`, preconditions, state deltas, `animation_clip_id`) exports a deterministic tool/macro descriptor.",
+      "governed_decode_grammar": "Pin stable 64-bit `action_id` & `macro_id` symbols in `ontology/*.n3` so a future tiny `.p64` model (`infer.decode.governed_token_step`) selects only valid, grammar-constrained action/macro IDs — never raw joint floats.",
+      "compact_state_observation": "Expose `summarize_observation(instance_state_64)` in `source/actuation.vibe` emitting <= 16 named semantic slots (< 128 tokens) for tiny-LLM context windows.",
+      "shacl_deontic_firewall": "Gate every LLM-proposed trigger/macro through `shacl_credential_gate` + `deontic_govern` (`qualia-agency.shacl.ttl`) before `QualiaPortal` executes any `SKL2` motor or port mutation."
+    },
+    "required_behavior_upgrades": [
+      "**[Sloped-Terrain Subterranean Root-Skeleton Boundary Gate (`SKL2` + `.m64` + SHACL)]** Author SHACL shape & `actuation.vibe` `on_spawn` DCA IK solver enforcing `y_joint + r <= h_terrain(x, z) - d_min(s)` and `y_joint - r >= h_bedrock(x, z) + eps` across all radial lateral, sinker, and taproot `SKL2` chains (writing per-instance slope-adapted joint motors to `IOVR` `0x0302`, with explicit SHACL exception only for `bank_erosion_undercut`).",
+      "**[Runtime Scripting & Macros (`source/actuation.vibe`)]** Upgrade `actuation.vibe` (currently `substantive_curves`, `2756 B`) to implement `on_spawn`, `on_tick`, `on_trigger`, `on_macro`, and `summarize_observation` driving `SKL2` clips `['root_plate_slope_and_strata_conform_ik (`on_spawn` -> `IOVR`)', 'wind_calm_breeze_sway', 'wind_gust_storm_deflection_and_root_tension_xpbd']`.",
+      "**[Tiny-LLM (`.p64`) Readiness Contract]** Project `export_ai_tools: true` (`qualia.twin.evaluate_ethogram_and_entity_affordance`) + grammar-constrained `action_id`/`macro_id` lexicon and SHACL/deontic firewall hooks so a future tiny `.p64` model can safely trigger macros without re-authoring the asset."
+    ]
+  },
+  "required_updates": [
+    "**[1:1 SI Metric Scale Mismatch (`DTA-ID-05`)]** Manifest declares diagonal `~0.22 m`, but `trifolium-repens-skinned.10d` AABB diagonal is `0.8301 m` (extents `[0.5372, 0.2277, 0.5905] m`). Disable unit-cube normalization and preserve true 1:1 metre coordinates.",
+    "**[Structured Semantic Spatial & Boundary Description (`GTOP` `0x0300` + `RCC8` `.q42`)]** Seal anchored `GTOP` geometry-topology graph (`qualia.topology.harbour_gtop_geometry_graphs`, currently `GTOP=False`) + `RCC8`/situated spatial predicates (`qualia.q42.encode_spatial_predicates_and_situated_place_time`) encoding footprints, horizon/enclosure boundaries, clearance zones, NavMesh portals, and 3D socket anchors for deterministic VibeScript/SHACL scripting.",
+    "**[Online Botany & Biodiversity Dataset Ingestion (`taxon.q42`)]** Harvest & compile authoritative quantitative traits, phenology, and taxonomy from online datasets (`AusTraits` CC-BY 4.0 measured leaf/height/root/wood/fire traits, `APNI/APC`, `ALA Biocache`, `GBIF`, `WFO`, `Plant Ontology` `PO`/`FLOPO`) into `ontology/taxon.n3` + `traits-provenance.n3` -> `dist/taxon.q42` (backbone IRIs present: `True`, bookmarks pinned: `7`, cached ALA/GBIF JSON: `True`).",
+    "**[Terminal Branchlet Sub-Branching & Foliage Architecture Overhaul]** Replace unrotated/flattened `instance_on_points` + `realize_instances` leaf clouds with welded pipe-model terminal twiglets (`weld_multi_junction`), phyllotactic petiole-and-lamina spray archetypes (`qualia.botany.step_fspm_vascular_and_leaf`), PGA-oriented Two-Tier `AREF`+`INST` instancing (`compose_assembly_10d`), 6-tier `cluster_foliage_aggregate_lods`, and `PROSPECT` two-sided leaf translucency.",
+    "**[Sloped-Terrain Subterranean Root-Skeleton Boundary Gate (`SKL2` + `.m64` + SHACL)]** Author SHACL shape & `actuation.vibe` `on_spawn` DCA IK solver enforcing `y_joint + r <= h_terrain(x, z) - d_min(s)` and `y_joint - r >= h_bedrock(x, z) + eps` across all radial lateral, sinker, and taproot `SKL2` chains (writing per-instance slope-adapted joint motors to `IOVR` `0x0302`, with explicit SHACL exception only for `bank_erosion_undercut`).",
+    "**[Runtime Scripting & Macros (`source/actuation.vibe`)]** Upgrade `actuation.vibe` (currently `substantive_curves`, `2756 B`) to implement `on_spawn`, `on_tick`, `on_trigger`, `on_macro`, and `summarize_observation` driving `SKL2` clips `['root_plate_slope_and_strata_conform_ik (`on_spawn` -> `IOVR`)', 'wind_calm_breeze_sway', 'wind_gust_storm_deflection_and_root_tension_xpbd']`.",
+    "**[Tiny-LLM (`.p64`) Readiness Contract]** Project `export_ai_tools: true` (`qualia.twin.evaluate_ethogram_and_entity_affordance`) + grammar-constrained `action_id`/`macro_id` lexicon and SHACL/deontic firewall hooks so a future tiny `.p64` model can safely trigger macros without re-authoring the asset.",
+    "**[10D Coordinates]** Add `coordinates_10d: [q, v, w, x, y, z, t, alpha, mu, sigma]` in `manifest.q42.yaml`.",
+    "**[Hierarchical Component/Organ BOM]** Populate `components:` (for `poiesis`) or `organs:`/`anatomical_parts:` (for `intenteco`) with distinct part DIDs (`REQ-MADE-001`).",
+    "**[Create & Push GitHub Repo]** Create `https://github.com/intenteco/trifolium-repens` and push clean `main` commit (currently `0` local commits, `10` uncommitted paths)."
+  ],
+  "desirable_updates": [
+    "**[ShEx ShapeMap (`shapes.shex`)]** Add Stage-1 ShEx shapes (`ontology/shapes.shex`) for BioPortal/LOD `owl:Thing` pruning and `@<LoadedHmcPayload> OR @<WireframeStub>` streaming validation.",
+    "**[W3C Solid Exit Strategy Metadata]** Add W3C Solid Pod export mappings (`solid:TypeIndex`, `acp:AccessControl`, lossless `.q42` <-> `.ttl`/`.nq` roundtrip provenance) aligned with `lod-cloud/solid_exit_exporter.py`.",
+    "**[193-Row Deliverable Dossier (`dossier/claims.json`)]** Populate/refresh pinned catalogue `2026-10-24.2` deliverable ledger (`model-completion-claims.md`)."
+  ]
+}

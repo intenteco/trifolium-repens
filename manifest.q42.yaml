@@ -1,0 +1,77 @@
+---
+"@context":
+  "@vocab": "https://qualiadb.org/schema/q42#"
+  ecopunk: "https://ecopunk.org/ontology/biosphere#"
+  dwc: "http://rs.tdwg.org/dwc/terms/"
+  po: "http://purl.obolibrary.org/obo/PO_"
+  qudt: "http://qudt.org/schema/qudt/"
+  unit: "http://qudt.org/vocab/unit/"
+  dct: "http://purl.org/dc/terms/"
+"@id": "https://ecopunk.org/entity/taxa/trifolium-repens"
+"@type":
+  - "HypermediaAssetManifest"
+  - "SpeciesEmbodiment"
+  - "ecopunk:TaxonEmbodiment"
+schema_version: "yaml-ld-q42/v2"
+name: "trifolium-repens"
+slug: "trifolium-repens"
+title: "Trifolium repens L. (White Clover)"
+did: "did:q42:taxon:trifolium_repens"
+domain: "biosphere"
+domestication_status: "naturalised"
+epistemic_zone: "empirical"
+embodiment_mode: "holographic_10d_v2"
+fiction: false
+quality_profile: "production16"
+export_ai_tools: true
+dct:creator: "Timothy Charles Holborn"
+dct:license: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+biodiversity_identifiers:
+  scientific_name: "Trifolium repens L."
+  family: "Fabaceae"
+  order: "Fabales"
+  apc_concept_iri: "https://id.biodiversity.org.au/node/apni/2909697"
+  gbif_usage_key: 5358748
+  ala_occurrence_count: 22016
+  austraits_doi: "https://doi.org/10.1038/s41597-021-01006-6"
+dimensions_si:
+  height_m: 0.22
+  canopy_width_m: 0.54
+  root_depth_m: 0.15
+  frame_mass_kg: 0.214
+  leaf_mass_per_area_g_m2: 44.0
+  seed_dry_mass_mg: 0.64
+twin_family_manifest:
+  sex_morphs: ["Hermaphroditic", "VegetativeRamet"]
+  lifecycle_stages:
+    - stage: "SeedOrSpore"
+      age_days: 10.0
+      scale: 0.10
+    - stage: "Juvenile"
+      age_days: 45.0
+      scale: 0.48
+    - stage: "Adult"
+      age_days: 160.0
+      scale: 1.00
+    - stage: "Senescent"
+      age_days: 540.0
+      scale: 1.06
+    - stage: "Deceased"
+      age_days: 900.0
+      scale: 0.82
+  procedural_seed_cohorts: [101, 202, 303, 404, 505]
+representation_profiles:
+  - id: "film"
+    resource: "dist/trifolium-repens-pbr.10d"
+  - id: "open_world_game"
+    resource: "dist/lods/lod0.10d"
+  - id: "cartoon"
+    resource: "dist/lods/lod1.10d"
+multiscale_strata:
+  L0_Continuum: "slga_rhizosphere_soil_moisture_and_compaction_m64"
+  L1_RigidArticulated: "skl2_subterranean_root_horizon_ik_and_shoot_rig"
+  L2_SoftBodyFluid: "xpbd_wind_sway_and_walkthrough_culm_parting"
+  L3_MolecularChemical: "c3_photosynthesis_lma_44_flavonoids"
+  L4_CellularBiological: "stomatal_guard_cells_and_mycorrhizal_cortex"
+  L5_EcologicalGeomorphic: "stolon_resprouter_and_herbivore_grazing_guild"
+  L6_QuantumPhysics: "prospect_psii_exciton_coherence_par_nir_transfer"

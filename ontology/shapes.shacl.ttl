@@ -1,0 +1,12 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ecopunk:FloraTaxonShape
+    a sh:NodeShape ;
+    sh:targetClass ecopunk:TaxonEmbodiment ;
+    sh:property [ sh:path dwc:scientificName ; sh:minCount 1 ] ;
+    sh:property [ sh:path ecopunk:domesticationStatus ; sh:minCount 1 ] ;
+    sh:property [ sh:path ecopunk:maxHeightM ; sh:minCount 1 ; sh:datatype xsd:double ; sh:minExclusive 0.0 ] ;
+    sh:property [ sh:path ecopunk:rootDepthM ; sh:minCount 1 ; sh:datatype xsd:double ; sh:minExclusive 0.0 ] .

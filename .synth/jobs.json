@@ -1,0 +1,19 @@
+{
+  "schema": "synth.jobs/v1",
+  "items": [
+    {
+      "id": "trifolium-repens-taxon-n3",
+      "kind": "compile",
+      "source_path": "eco-intent/trifolium-repens/ontology/taxon.n3",
+      "out_q42": "trifolium-repens-16g-taxon.q42",
+      "ingest_to_graph": false
+    },
+    {
+      "id": "trifolium-repens-manifest-yaml",
+      "kind": "compile",
+      "source_path": "eco-intent/trifolium-repens/manifest.q42.yaml",
+      "out_q42": "trifolium-repens-16g-index.q42",
+      "ingest_to_graph": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "synth.project/v1",
+  "name": "trifolium-repens",
+  "brief": "Trifolium repens L. (White Clover) - SE Australian groundcover (herb, naturalised) ontology, parametric multi-part CAD and Hypermedia (.hmc) production repository (WEB-WP-16G).",
+  "sources": [
+    "manifest.q42.yaml",
+    "ontology",
+    "source",
+    "dossier"
+  ],
+  "working": "previews",
+  "delivered": "dist"
+}

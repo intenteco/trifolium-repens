@@ -1,0 +1,47 @@
+{
+  "schema": "synth.semantic-bookmarks/v1",
+  "items": [
+    {
+      "id": "apc-trifolium-repens",
+      "url": "https://id.biodiversity.org.au/node/apni/2909697",
+      "kind": "page",
+      "title": "APC/APNI taxon concept - Trifolium repens"
+    },
+    {
+      "id": "gbif-trifolium-repens",
+      "url": "https://www.gbif.org/species/5358748",
+      "kind": "page",
+      "title": "GBIF - Trifolium repens L."
+    },
+    {
+      "id": "ala-trifolium-repens",
+      "url": "https://bie.ala.org.au/search?q=Trifolium+repens",
+      "kind": "page",
+      "title": "ALA species page search - Trifolium repens"
+    },
+    {
+      "id": "vicflora-trifolium-repens",
+      "url": "https://vicflora.rbg.vic.gov.au/flora/search?q=Trifolium+repens",
+      "kind": "page",
+      "title": "VicFlora - Trifolium repens"
+    },
+    {
+      "id": "plantnet-trifolium-repens",
+      "url": "https://plantnet.rbgsyd.nsw.gov.au/cgi-bin/NSWfl.pl?page=nswfl&lvl=sp&name=Trifolium+repens",
+      "kind": "page",
+      "title": "PlantNET (NSW Flora) - Trifolium repens"
+    },
+    {
+      "id": "austraits-trifolium-repens",
+      "url": "https://austraits.org/",
+      "kind": "page",
+      "title": "AusTraits plant trait database (height, leaf, seed traits)"
+    },
+    {
+      "id": "ala-occurrences-trifolium-repens",
+      "url": "https://api.ala.org.au/occurrences/occurrences/search?q=taxon_name:%22Trifolium%20repens%22&pageSize=0&facets=stateProvince",
+      "kind": "rest",
+      "title": "ALA occurrence facets by state"
+    }
+  ]
+}

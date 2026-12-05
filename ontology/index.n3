@@ -1,0 +1,17 @@
+@prefix qualia: <https://qualiadb.org/ontology/> .
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://ecopunk.org/entity/taxa/trifolium-repens>
+    a ecopunk:TaxonEmbodiment ;
+    dct:title "Trifolium repens L. (White Clover)" ;
+    dct:creator "Timothy Charles Holborn" ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    ecopunk:domesticationStatus "naturalised" ;
+    qualia:stratumL0 "slga_rhizosphere_soil_moisture_and_compaction_m64" ;
+    qualia:stratumL1 "skl2_subterranean_root_horizon_ik_and_shoot_rig" ;
+    qualia:stratumL2 "xpbd_wind_sway_and_walkthrough_culm_parting" ;
+    qualia:stratumL3 "c3_photosynthesis_flavonoids" ;
+    qualia:stratumL4 "stomatal_guard_cells_and_mycorrhizal_cortex" ;
+    qualia:stratumL5 "stolon_resprouter_and_herbivore_grazing_guild" ;
+    qualia:stratumL6QuantumPhysics "prospect_psii_exciton_coherence_par_nir_transfer" .

@@ -1,0 +1,26 @@
+# Trifolium repens L. - DCAT distribution manifest
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix qualia: <urn:qualia:taxon:> .
+@prefix member: <urn:qualia:member:trifolium-repens:> .
+
+qualia:trifolium_repens a dcat:Dataset ;
+    owl:sameAs <did:q42:taxon:trifolium_repens> , <did:q42:taxon:trifolium-repens> ;
+    dct:title "Trifolium repens L. (White Clover) Hypermedia Dataset"@en ;
+    dct:publisher <https://github.com/intenteco> ;
+    dct:license <https://spdx.org/licenses/CC-BY-4.0.html> ;
+    dcat:landingPage <https://github.com/intenteco/trifolium-repens> ;
+    dct:hasPart member:manifest-yaml , member:taxon-n3 , member:taxon-ttl , member:index-n3 , member:vibe-cad , member:actuation-vibe , member:hmc , member:mesh-10d , member:pbr-10d , member:substrate-m64 , member:field-emf .
+
+member:manifest-yaml a dcat:Distribution ; dcat:accessURL <file:manifest.q42.yaml> .
+member:taxon-n3 a dcat:Distribution ; dcat:accessURL <file:ontology/taxon.n3> .
+member:taxon-ttl a dcat:Distribution ; dcat:accessURL <file:ontology/taxon.ttl> .
+member:index-n3 a dcat:Distribution ; dcat:accessURL <file:ontology/index.n3> .
+member:vibe-cad a dcat:Distribution ; dcat:accessURL <file:source/trifolium-repens.vibe> .
+member:actuation-vibe a dcat:Distribution ; dcat:accessURL <file:source/actuation.vibe> .
+member:hmc a dcat:Distribution ; dcat:accessURL <file:dist/trifolium-repens.hmc> .
+member:mesh-10d a dcat:Distribution ; dcat:accessURL <file:dist/trifolium-repens.10d> .
+member:pbr-10d a dcat:Distribution ; dcat:accessURL <file:dist/trifolium-repens-pbr.10d> .
+member:substrate-m64 a dcat:Distribution ; dcat:accessURL <file:dist/trifolium-repens-substrate.m64> .
+member:field-emf a dcat:Distribution ; dcat:accessURL <file:dist/trifolium-repens-field.emf> .
