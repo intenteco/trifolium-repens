@@ -16,7 +16,7 @@
 @prefix organ: <urn:qualia:taxon:trifolium_repens:organ:> .
 
 qualia:trifolium_repens a dwc:Taxon ;
-    owl:sameAs <did:q42:taxon:trifolium_repens> , <did:q42:taxon:trifolium-repens> ;
+    qualia:hasQualifiedIdentifier <did:q42:taxon:trifolium_repens> , <did:q42:taxon:trifolium-repens> ;
     rdfs:label "White Clover"@en , "Trifolium repens L."@la ;
     dwc:kingdom "Plantae" ;
     dwc:scientificName "Trifolium repens L." ;
@@ -31,7 +31,7 @@ qualia:trifolium_repens a dwc:Taxon ;
     q42:morphologyStatus "registry-estimate-unverified" ;
     dwc:taxonConceptID <https://id.biodiversity.org.au/node/apni/2909697> ;
     q42:alaMatch "Trifolium repens [species/exactMatch/None]" ;
-    owl:sameAs <https://www.gbif.org/species/5358748> ;
+    qualia:hasQualifiedIdentifier <https://www.gbif.org/species/5358748> ;
     q42:alaOccurrenceRecords "22016"^^xsd:integer ;
     q42:alaOccurrenceRecordsIn [ q42:stateProvince "New South Wales" ; q42:count "10867"^^xsd:integer ] ;
     q42:alaOccurrenceRecordsIn [ q42:stateProvince "Victoria" ; q42:count "8457"^^xsd:integer ] ;

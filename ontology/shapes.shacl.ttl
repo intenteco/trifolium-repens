@@ -1,5 +1,5 @@
 @prefix sh: <http://www.w3.org/ns/shacl#> .
-@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix ecopunk: <https://ns.civics.au/ecopunk/ontology/biosphere#> .
 @prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 

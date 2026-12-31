@@ -1,0 +1,17 @@
+# Copyright (c) 2026 Timothy Charles Holborn. Licensed under CC BY-NC-ND 4.0
+@prefix qdb: <https://ns.civics.au/qualiadb/core#> .
+@prefix hro: <https://ns.civics.au/human-rights-odrl#> .
+@prefix spc: <https://ns.civics.au/ecopunk/ontology/permissive-commons#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix ent: <https://ns.civics.au/entity/taxa/> .
+
+ent:trifolium-repens a qdb:CustodianshipRecord ;
+    dct:title "Trifolium repens L. (White Clover)" ;
+    dct:creator "Timothy Charles Holborn" ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    hro:agreementBasis "UDHR Article 27(2) / ICESCR Article 15(1)(c) — moral and material interests of the author" ;
+    hro:vocabularyProfile "human-rights-agreement-v1" ;
+    spc:policy "PC-PAYDOWN-1.0" ;
+    hro:humanDignityProtected true ;
+    hro:humanAgencyProtected true ;
+    qdb:humanReviewStatus "PENDING_HUMAN_REVIEW" .

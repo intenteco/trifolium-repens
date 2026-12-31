@@ -6,7 +6,7 @@
 @prefix member: <urn:qualia:member:trifolium-repens:> .
 
 qualia:trifolium_repens a dcat:Dataset ;
-    owl:sameAs <did:q42:taxon:trifolium_repens> , <did:q42:taxon:trifolium-repens> ;
+    qualia:hasQualifiedIdentifier <did:q42:taxon:trifolium_repens> , <did:q42:taxon:trifolium-repens> ;
     dct:title "Trifolium repens L. (White Clover) Hypermedia Dataset"@en ;
     dct:publisher <https://github.com/intenteco> ;
     dct:license <https://spdx.org/licenses/CC-BY-4.0.html> ;

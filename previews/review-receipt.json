@@ -58,7 +58,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 373936,
-    "path": "\\\\?\\C:\\github\\synth\\target-prod\\runs\\trifolium-repens-16g-20261120-230126-651-230f0d\\trifolium-repens.10d",
+    "path": "\\/?/<workspace>/synth\\target-prod\\runs\\trifolium-repens-16g-20261120-230126-651-230f0d\\trifolium-repens.10d",
     "sha256": "febb443804b6df05fe923f4d59a837c5c78cf39be76dcb0538d6ef5e58645d45"
   },
   "textures": {

@@ -1228,7 +1228,7 @@ let pbr_base = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
     normal_map: surface_pbr_set.normal,
     orm_map: surface_pbr_set.orm,
     albedo: surface_maps.colour,
-    entity_iri: "https://ecopunk.org/entity/taxa/trifolium-repens",
+    entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens",
     topology: true,
     spatial_index: true
 });
@@ -1237,24 +1237,24 @@ let pbr_base = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
 let skl2 = capability.invoke("hypermedia.kinetics.compile_skl2_rig", {
     source: pbr_base,
     joints: [
-        { iri: "https://ecopunk.org/entity/taxa/trifolium-repens#joint_root_collar", swing_twist_rad: [0.08, 0.08, -0.05, 0.05], solver_regime: 0, bone_length_m: 0.05, segment_mass_kg: 0.053, epistemic_tier: 2, confidence_q8: 230 },
-        { iri: "https://ecopunk.org/entity/taxa/trifolium-repens#joint_root_mid", parent: 0, swing_twist_rad: [0.35, 0.35, -0.15, 0.15], solver_regime: 1, bone_length_m: 0.075, segment_mass_kg: 0.032, epistemic_tier: 2, confidence_q8: 220 },
-        { iri: "https://ecopunk.org/entity/taxa/trifolium-repens#joint_root_tip", parent: 1, swing_twist_rad: [0.45, 0.45, -0.20, 0.20], solver_regime: 1, bone_length_m: 0.075, segment_mass_kg: 0.021, epistemic_tier: 2, confidence_q8: 215 },
-        { iri: "https://ecopunk.org/entity/taxa/trifolium-repens#joint_lateral_root_e", parent: 0, swing_twist_rad: [0.42, 0.42, -0.20, 0.20], solver_regime: 1, bone_length_m: 0.083, segment_mass_kg: 0.017, epistemic_tier: 2, confidence_q8: 215 },
-        { iri: "https://ecopunk.org/entity/taxa/trifolium-repens#joint_lateral_root_w", parent: 0, swing_twist_rad: [0.42, 0.42, -0.20, 0.20], solver_regime: 1, bone_length_m: 0.083, segment_mass_kg: 0.017, epistemic_tier: 2, confidence_q8: 215 },
-        { iri: "https://ecopunk.org/entity/taxa/trifolium-repens#joint_shoot_mid", parent: 0, swing_twist_rad: [0.58, 0.58, -0.28, 0.28], solver_regime: 1, bone_length_m: 0.121, segment_mass_kg: 0.047, epistemic_tier: 2, confidence_q8: 230 },
-        { iri: "https://ecopunk.org/entity/taxa/trifolium-repens#joint_canopy_apex", parent: 5, swing_twist_rad: [0.78, 0.78, -0.35, 0.35], solver_regime: 1, bone_length_m: 0.099, segment_mass_kg: 0.026, epistemic_tier: 2, confidence_q8: 225 }
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens#joint_root_collar", swing_twist_rad: [0.08, 0.08, -0.05, 0.05], solver_regime: 0, bone_length_m: 0.05, segment_mass_kg: 0.053, epistemic_tier: 2, confidence_q8: 230 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens#joint_root_mid", parent: 0, swing_twist_rad: [0.35, 0.35, -0.15, 0.15], solver_regime: 1, bone_length_m: 0.075, segment_mass_kg: 0.032, epistemic_tier: 2, confidence_q8: 220 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens#joint_root_tip", parent: 1, swing_twist_rad: [0.45, 0.45, -0.20, 0.20], solver_regime: 1, bone_length_m: 0.075, segment_mass_kg: 0.021, epistemic_tier: 2, confidence_q8: 215 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens#joint_lateral_root_e", parent: 0, swing_twist_rad: [0.42, 0.42, -0.20, 0.20], solver_regime: 1, bone_length_m: 0.083, segment_mass_kg: 0.017, epistemic_tier: 2, confidence_q8: 215 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens#joint_lateral_root_w", parent: 0, swing_twist_rad: [0.42, 0.42, -0.20, 0.20], solver_regime: 1, bone_length_m: 0.083, segment_mass_kg: 0.017, epistemic_tier: 2, confidence_q8: 215 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens#joint_shoot_mid", parent: 0, swing_twist_rad: [0.58, 0.58, -0.28, 0.28], solver_regime: 1, bone_length_m: 0.121, segment_mass_kg: 0.047, epistemic_tier: 2, confidence_q8: 230 },
+        { iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens#joint_canopy_apex", parent: 5, swing_twist_rad: [0.78, 0.78, -0.35, 0.35], solver_regime: 1, bone_length_m: 0.099, segment_mass_kg: 0.026, epistemic_tier: 2, confidence_q8: 225 }
     ]
 });
 
 let rig_binds = [
-    { iri: "https://ecopunk.org/entity/taxa/trifolium-repens#joint_root_collar", world_position_m: [0.0, 0.0, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/trifolium-repens#joint_root_mid", world_position_m: [0.0, -0.072, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/trifolium-repens#joint_root_tip", world_position_m: [0.0, -0.142, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/trifolium-repens#joint_lateral_root_e", world_position_m: [0.151, -0.063, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/trifolium-repens#joint_lateral_root_w", world_position_m: [-0.151, -0.063, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/trifolium-repens#joint_shoot_mid", world_position_m: [0.0, 0.11, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
-    { iri: "https://ecopunk.org/entity/taxa/trifolium-repens#joint_canopy_apex", world_position_m: [0.0, 0.202, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] }
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens#joint_root_collar", world_position_m: [0.0, 0.0, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens#joint_root_mid", world_position_m: [0.0, -0.072, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens#joint_root_tip", world_position_m: [0.0, -0.142, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens#joint_lateral_root_e", world_position_m: [0.151, -0.063, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens#joint_lateral_root_w", world_position_m: [-0.151, -0.063, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens#joint_shoot_mid", world_position_m: [0.0, 0.11, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] },
+    { iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens#joint_canopy_apex", world_position_m: [0.0, 0.202, 0.0], world_rotor_wxyz: [1.0, 0.0, 0.0, 0.0] }
 ];
 
 let base_skin = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
@@ -1263,8 +1263,8 @@ let base_skin = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
     binds: rig_binds,
     method: "envelope",
     falloff_m: 0.12,
-    actor_group_iri: "https://ecopunk.org/entity/taxa/trifolium-repens#joint_root_collar",
-    context_iri: "https://ecopunk.org/entity/taxa/trifolium-repens"
+    actor_group_iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens#joint_root_collar",
+    context_iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens"
 });
 
 let skinned = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
@@ -1273,18 +1273,18 @@ let skinned = capability.invoke("hypermedia.kinetics.bind_skin_and_morphs", {
     binds: rig_binds,
     method: "envelope",
     falloff_m: 0.12,
-    actor_group_iri: "https://ecopunk.org/entity/taxa/trifolium-repens#joint_root_collar",
-    context_iri: "https://ecopunk.org/entity/taxa/trifolium-repens",
+    actor_group_iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens#joint_root_collar",
+    context_iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens",
     morph_targets: [
         {
-            iri: "https://ecopunk.org/entity/taxa/trifolium-repens#morph_grazed_defoliation",
+            iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens#morph_grazed_defoliation",
             deltas: [
                 { vertex: 0, position_m: [0.0, -0.0396, 0.0] },
                 { vertex: 1, position_m: [0.008, -0.033, 0.0] }
             ]
         },
         {
-            iri: "https://ecopunk.org/entity/taxa/trifolium-repens#morph_walkthrough_parting",
+            iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens#morph_walkthrough_parting",
             deltas: [
                 { vertex: 0, position_m: [0.0756, -0.0132, 0.0] },
                 { vertex: 2, position_m: [-0.0756, -0.0132, 0.0] }
@@ -1304,7 +1304,7 @@ let pheno_vigorous = capability.invoke("hypermedia.kinetics.step_cartoon_kinetic
 
 let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordances", {
     source: skl2.container_10d,
-    taxon_iri: "https://ecopunk.org/entity/taxa/trifolium-repens",
+    taxon_iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens",
     envelope: { length_m: [0.02, 1.89], width_m: [0.02, 1.89], height_m: [0.04, 2.5], mass_kg: [0.053, 5.0] },
     frame_mass_kg: 0.214,
     phenotypes: [
@@ -1314,9 +1314,9 @@ let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordan
     ],
     mode_count: 2,
     affordances: [
-        { action_iri: "https://ecopunk.org/entity/taxa/trifolium-repens#act_walkthrough_part", anchor_joint_iri: "https://ecopunk.org/entity/taxa/trifolium-repens#joint_shoot_mid", capability_iri: "https://ecopunk.org/ontology/biosphere#WalkThroughParting", topic_iri: "https://ecopunk.org/topic/foliage_parted", category: "physical" },
-        { action_iri: "https://ecopunk.org/entity/taxa/trifolium-repens#act_herbivore_graze", anchor_joint_iri: "https://ecopunk.org/entity/taxa/trifolium-repens#joint_canopy_apex", capability_iri: "https://ecopunk.org/ontology/biosphere#HerbivoreGrazing", topic_iri: "https://ecopunk.org/topic/foliage_grazed", category: "biological" },
-        { action_iri: "https://ecopunk.org/entity/taxa/trifolium-repens#act_clamp_root_horizon", anchor_joint_iri: "https://ecopunk.org/entity/taxa/trifolium-repens#joint_root_tip", capability_iri: "https://ecopunk.org/ontology/biosphere#SubterraneanRootBoundaryIK", topic_iri: "https://ecopunk.org/topic/root_horizon_clamped", category: "sensing" }
+        { action_iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens#act_walkthrough_part", anchor_joint_iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens#joint_shoot_mid", capability_iri: "https://ns.civics.au/ecopunk/ontology/biosphere#WalkThroughParting", topic_iri: "https://ns.civics.au/ecopunk/topic/foliage_parted", category: "physical" },
+        { action_iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens#act_herbivore_graze", anchor_joint_iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens#joint_canopy_apex", capability_iri: "https://ns.civics.au/ecopunk/ontology/biosphere#HerbivoreGrazing", topic_iri: "https://ns.civics.au/ecopunk/topic/foliage_grazed", category: "biological" },
+        { action_iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens#act_clamp_root_horizon", anchor_joint_iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens#joint_root_tip", capability_iri: "https://ns.civics.au/ecopunk/ontology/biosphere#SubterraneanRootBoundaryIK", topic_iri: "https://ns.civics.au/ecopunk/topic/root_horizon_clamped", category: "sensing" }
     ],
     developmental_keyframes: [
         { age_days: 10.0, stage: 0, crown_scale: 0.10, trunk_scale: 0.10, lai_multiplier: 0.06 },
@@ -1329,11 +1329,11 @@ let eont_10d = capability.invoke("qualia.manifold.compile_ssm1_and_eont_affordan
 
 let gtop_res = capability.invoke("qualia.topology.harbour_gtop_geometry_graphs", {
     source: base_skin.mesh,
-    geometry_iri: "https://ecopunk.org/entity/taxa/trifolium-repens#gtop",
+    geometry_iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens#gtop",
     metric_regime: "Euclidean",
     graphs: [
         {
-            graph_iri: "https://ecopunk.org/entity/taxa/trifolium-repens#rhizosphere_and_canopy_boundary",
+            graph_iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens#rhizosphere_and_canopy_boundary",
             role: "SemanticOverlay",
             morphology: "DirectedMultigraph",
             anchors: [
@@ -1348,8 +1348,8 @@ let gtop_res = capability.invoke("qualia.topology.harbour_gtop_geometry_graphs",
 
 let lod1_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 800, max_error: 0.025 });
 let lod2_mesh = capability.invoke("hypermedia.manifold.simplify", { mesh: frame_mesh, mode: "decimate", target_triangles: 180, max_error: 0.065 });
-let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod1_mesh, albedo: surface_maps.colour, entity_iri: "https://ecopunk.org/entity/taxa/trifolium-repens#lod1", topology: true, spatial_index: true });
-let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod2_mesh, albedo: surface_maps.colour, entity_iri: "https://ecopunk.org/entity/taxa/trifolium-repens#lod2", topology: true, spatial_index: true });
+let lod1_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod1_mesh, albedo: surface_maps.colour, entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens#lod1", topology: true, spatial_index: true });
+let lod2_10d = capability.invoke("hypermedia.manifold.compile_10d_pbr", { mesh: lod2_mesh, albedo: surface_maps.colour, entity_iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens#lod2", topology: true, spatial_index: true });
 
 let substrate_m64 = capability.invoke("hypermedia.geodesy.compile_m64", {
     origin_lat_lon: [-34.05, 150.7], base_elevation_m: 90.0, grid_side: 16, record_mode: "strata",

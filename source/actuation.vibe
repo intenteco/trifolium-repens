@@ -50,7 +50,7 @@ pure fn on_trigger(event_kind: f64, intensity: f64, grazed_defoliation: f64) {
 
 pure fn summarize_observation(foliar_biomass: f64, soil_moisture: f64, lifecycle_stage: f64) {
     return {
-        taxon_iri: "https://ecopunk.org/entity/taxa/trifolium-repens",
+        taxon_iri: "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens",
         domestication_status: "naturalised",
         foliar_biomass: foliar_biomass,
         soil_moisture: soil_moisture,
@@ -60,3 +60,9 @@ pure fn summarize_observation(foliar_biomass: f64, soil_moisture: f64, lifecycle
 
 let sample_spawn = on_spawn(0.0, -0.12, 0.05, 0.85);
 let sample_tick = on_tick(5.5, 1.2, 0.25, 0.40, 14.0, 0.65);
+
+let host_dispatch = capability.invoke("biosphere.fauna.step_kinematics", {
+    entity_iri: "https://ns.civics.au/entity/taxa/trifolium-repens",
+    asset_class: "fauna",
+    state: sample_spawn
+});

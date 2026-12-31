@@ -1,13 +1,13 @@
 ---
 "@context":
-  "@vocab": "https://qualiadb.org/schema/q42#"
-  ecopunk: "https://ecopunk.org/ontology/biosphere#"
+  "@vocab": "https://ns.civics.au/qualiadb/schema/q42#"
+  ecopunk: "https://ns.civics.au/ecopunk/ontology/biosphere#"
   dwc: "http://rs.tdwg.org/dwc/terms/"
   po: "http://purl.obolibrary.org/obo/PO_"
   qudt: "http://qudt.org/schema/qudt/"
   unit: "http://qudt.org/vocab/unit/"
   dct: "http://purl.org/dc/terms/"
-"@id": "https://ecopunk.org/entity/taxa/trifolium-repens"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/trifolium-repens"
 "@type":
   - "HypermediaAssetManifest"
   - "SpeciesEmbodiment"
@@ -25,7 +25,7 @@ fiction: false
 quality_profile: "production16"
 export_ai_tools: true
 dct:creator: "Timothy Charles Holborn"
-dct:license: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+dct:license: "CC-BY-NC-ND-4.0"
 biodiversity_identifiers:
   scientific_name: "Trifolium repens L."
   family: "Fabaceae"
@@ -85,3 +85,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:d5459e81950d1481be288ff0c819ec54ed3221c8dee265ad5191c669097f7227"
   pre_upgrade_sha256: "d5459e81950d1481be288ff0c819ec54ed3221c8dee265ad5191c669097f7227"
+
+spatial_boundaries:
+  aabb_min_m: [-0.2589, -0.0538, -0.297]
+  aabb_max_m: [0.2782, 0.1739, 0.2935]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"

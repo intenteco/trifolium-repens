@@ -1,6 +1,6 @@
 # Asset Upgrade & Publication Audit — `trifolium-repens`
 
-- **Local Path:** `C:\github\eco-intent\trifolium-repens`
+- **Local Path:** `<workspace>/eco-intent\trifolium-repens`
 - **Target GitHub Repository:** `https://github.com/intenteco/trifolium-repens` (**NOT ON GITHUB**)
 - **Asset Family:** `flora_groundcover_herb`
 - **Assigned Execution Batch:** **Wave 1 — IntentEco Groundcover & Catalog Taxa Completion**
@@ -39,7 +39,7 @@
 - **QUDT Physical Units:** `True` | **Human-Being Grounding (`selfhood.n3` / `agency.n3`):** `False` | **W3C Solid Exit Metadata:** `False`
 - **Google Colab High-RAM Ontology Burst Candidate (`synth colab`):** `True` *(strictly native QualiaDB/Synth runtime, `disallow_third_party_rdf_engines: true`)*
 
-### Recommended External Ontology Bindings (`C:\github\lod-cloud\lod-q42-ontology-index.jsonld`)
+### Recommended External Ontology Bindings (`<workspace>/lod-cloud\lod-q42-ontology-index.jsonld`)
 - **`agrovoc`** (*AGROVOC*, tier `T2_ArchiveOrOboStep`, direct RDF/N3/SHACL, **Colab High-RAM Burst**)
 - **`bioportal-ncbitaxon`** (*NCBI organismal classification*, tier `T1_DirectQ42Ready`, migrate OWL -> SHACL+N3, **Colab High-RAM Burst**)
 - **`bioportal-po`** (*Plant Anatomy*, tier `T1_DirectQ42Ready`, migrate OWL -> SHACL+N3)
