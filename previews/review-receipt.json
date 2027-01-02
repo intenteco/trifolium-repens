@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 673856,
-    "path": "\\\\?\\C:\\github\\eco-intent\\trifolium-repens\\dist\\trifolium-repens-pbr.10d",
+    "path": "trifolium-repens/dist/trifolium-repens-pbr.10d",
     "sha256": "611750ec462103eaac91f862fe7d37dc917f1c8749244b3da427837b515a6b36"
   },
   "textures": {
     "asset_key": "outputs/trifolium-repens-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\trifolium-repens\\dist\\trifolium-repens.hmc",
+    "hmc_path": "trifolium-repens/dist/trifolium-repens.hmc",
     "hmc_sha256": "a1a8146bb4bf5049727db64f7c74955cc197fbd0ebd0ba18cd048a988ba7abfa",
     "requested": 0,
     "resident": 0
